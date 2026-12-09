@@ -1,20 +1,20 @@
 {
-  "name": "stmtools",
-  "package": "stmtools",
-  "version": "1.0.0",
-  "title": "مكتبة stmtools — مكتبة stmtools للغة APL للغة APL",
-  "description": "مكتبة stmtools للغة APL. كلمات عربية للغة APL تلف حزمة stmtools.",
-  "entry": "stmtools_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "stmtools"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "stmtools"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-stmtools"
+ "name": "stmtools",
+ "package": "stmtools",
+ "version": "1.0.0",
+ "title": "مكتبة stmtools للغة APL",
+ "description": "مكتبة stmtools للغة APL. كلمات عربية للغة APL تلف حزمة stmtools.",
+ "entry": "stmtools_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "stmtools"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "stmtools"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-stmtools"
 }
