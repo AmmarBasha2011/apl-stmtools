@@ -3,7 +3,7 @@
  "package": "stmtools",
  "version": "1.0.0",
  "title": "مكتبة stmtools للغة APL",
- "description": "مكتبة stmtools للغة APL. كلمات عربية للغة APL تلف حزمة stmtools.",
+ "description": "مصفوفات الزمكان لتحليل تداخل الرادار بأسماء عربية: النقاط والبيانات.",
  "entry": "stmtools_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
